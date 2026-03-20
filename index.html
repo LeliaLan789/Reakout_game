@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>欢迎来到打砖块游戏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section id="menuScreen" class="menu-screen">
+      <div class="menu-card">
+        <p class="menu-badge">Cartoon Arcade</p>
+        <h1>欢迎来到打砖块游戏！</h1>
+        <p class="menu-text">准备好控制挡板，弹飞小球，把所有砖块都清掉吧。</p>
+
+        <div class="menu-actions">
+          <button id="startButton" class="menu-button primary" type="button">开始游戏</button>
+          <button id="exitButton" class="menu-button secondary" type="button">退出游戏</button>
+        </div>
+
+        <p id="menuMessage" class="menu-message"></p>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="page hidden">
+      <h2 class="game-title">打砖块</h2>
+      <p class="hint">使用键盘左右方向键移动挡板，别让小球掉下去。</p>
+      <p class="scoreboard">当前分数：<span id="score">0</span></p>
+      <p id="message" class="message"></p>
+      <button id="restartButton" class="restart-button" type="button">重新开始</button>
+
+      <canvas id="gameCanvas" width="800" height="500"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
